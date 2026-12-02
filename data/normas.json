@@ -1,0 +1,389 @@
+{
+  "titulo": "Normas del servidor",
+  "intro": "Reglamento general de NORDICAL Network. Cada regla incumplida tiene su sanción, y la sanción siguiente depende de tu historial.",
+  "avisos": [
+    "No conocer una norma no te exime de ser sancionado.",
+    "La normativa puede cambiar en cualquier momento para cuidar los derechos de los jugadores y del servidor.",
+    "Lo que no esté contemplado queda a decisión del equipo staff."
+  ],
+  "pie": [
+    "Si tenés dudas, abrí un ticket y el staff te ayuda.",
+    "ATT: Manager VTO2285 · Co Manager Slariux"
+  ],
+  "normas": [
+    {
+      "categoria": "fair",
+      "titulo": "Uso de clientes ilegales",
+      "sanciones": [
+        "Ban temporal de 30 días",
+        "IP ban de 30 días",
+        "Ban permanente (sin posibilidad de apelar)"
+      ],
+      "aplica": [],
+      "noAplica": [],
+      "notas": [
+        "Si se confiesa el uso, la 1.ª sanción baja a 20 días.",
+        "Si se hace SS y se encuentra, se aplica la 1.ª sanción."
+      ]
+    },
+    {
+      "categoria": "fair",
+      "titulo": "Evasión de SS o negarse a ella",
+      "sanciones": [
+        "Ban temporal de 30 días",
+        "Ban temporal de 45 días",
+        "Ban permanente de la cuenta sancionada"
+      ],
+      "aplica": [],
+      "noAplica": [],
+      "notas": [
+        "Está permitido entrar con otra cuenta, pero si se sanciona por lo mismo es IP ban."
+      ]
+    },
+    {
+      "categoria": "fair",
+      "titulo": "Abuso o explotación de un bug",
+      "sanciones": [
+        "Ban temporal de 30 días",
+        "Ban temporal de 45 días"
+      ],
+      "aplica": [],
+      "noAplica": [],
+      "notas": [
+        "Si se colabora con el staff, la sanción puede reducirse y se borran los beneficios obtenidos del bug.",
+        "Vale para clanes completos y para miembros individuales."
+      ]
+    },
+    {
+      "categoria": "chat",
+      "titulo": "Mencionar la IP de un servidor ajeno",
+      "sanciones": [
+        "Ban permanente + IP ban del usuario"
+      ],
+      "aplica": [
+        "Pasar una IP por el chat público de MC, en carteles dentro del juego o incentivar a probar otro servidor por cualquier medio."
+      ],
+      "noAplica": [],
+      "notas": []
+    },
+    {
+      "categoria": "chat",
+      "titulo": "Mencionar un servidor ajeno",
+      "sanciones": [
+        "Aviso (warn 1/1)",
+        "Mute temporal de 24 hs",
+        "Mute temporal de 3 días"
+      ],
+      "aplica": [],
+      "noAplica": [],
+      "notas": []
+    },
+    {
+      "categoria": "eco",
+      "titulo": "Estafas de tradeos",
+      "sanciones": [
+        "Ban temporal de 10 días",
+        "Ban temporal de 15 días",
+        "Ban temporal de 25 días"
+      ],
+      "aplica": [
+        "Dos jugadores acuerdan tradear y uno no entrega el artículo."
+      ],
+      "noAplica": [],
+      "notas": []
+    },
+    {
+      "categoria": "pvp",
+      "titulo": "Spawn kill y TPAKILL intencional",
+      "sanciones": [
+        "Ban temporal de 1 día",
+        "Ban temporal de 8 días",
+        "Ban temporal de 15 días",
+        "Ban temporal de 30 días"
+      ],
+      "aplica": [
+        "Spawn kill: esperar al usuario fuera de su zona para matarlo seguido.",
+        "TPKILL: ambos usuarios están de acuerdo y uno mata al otro sin motivo."
+      ],
+      "noAplica": [
+        "TPAKILL: si se envía mal un tp o tpRandom a un usuario."
+      ],
+      "notas": []
+    },
+    {
+      "categoria": "chat",
+      "titulo": "Mal uso de /helpop y /report",
+      "sanciones": [
+        "Aviso (warn 1/1)",
+        "Mute temporal de 15 hs",
+        "Ban temporal de 1 día"
+      ],
+      "aplica": [],
+      "noAplica": [],
+      "notas": [
+        "Se usan solo para dudas y reportes, no para hablar."
+      ]
+    },
+    {
+      "categoria": "chat",
+      "titulo": "Spam y flood en el chat",
+      "sanciones": [
+        "Avisos (warn 1/2 y 2/2)",
+        "Mute temporal de 8 hs",
+        "Mute temporal de 15 hs",
+        "Mute temporal de 1 día"
+      ],
+      "aplica": [
+        "Spam: mandar el mismo mensaje más de 4 veces seguidas.",
+        "Flood: se considera a partir de los 7 caracteres."
+      ],
+      "noAplica": [],
+      "notas": [
+        "La sanción siguiente siempre depende de tu historial."
+      ]
+    },
+    {
+      "categoria": "chat",
+      "titulo": "Lenguaje inapropiado y temas +18",
+      "sanciones": [
+        "Avisos (warn 1/2 y 2/2), warn directo al llegar a 2/2",
+        "Mute temporal de 8 hs",
+        "Mute temporal de 15 hs",
+        "Mute temporal de 1 día",
+        "Ban temporal de 5 días"
+      ],
+      "aplica": [],
+      "noAplica": [],
+      "notas": [
+        "Si el usuario persiste, la sanción aumenta según la gravedad.",
+        "El staff puede sumar días según tu historial."
+      ]
+    },
+    {
+      "categoria": "eco",
+      "titulo": "Tradeos o intercambio de ítems por dinero real",
+      "sanciones": [
+        "Ban permanente de IP (todos los usuarios involucrados)"
+      ],
+      "aplica": [
+        "Todo ítem vendido fuera del servidor, sea personalizado o fuera de la tienda."
+      ],
+      "noAplica": [],
+      "notas": []
+    },
+    {
+      "categoria": "acc",
+      "titulo": "Amenazas fuera del servidor hacia un usuario o staff",
+      "sanciones": [
+        "Ban temporal de 45 días",
+        "Ban permanente de IP"
+      ],
+      "aplica": [],
+      "noAplica": [],
+      "notas": [
+        "La sanción depende de la gravedad (información real del usuario, datos personales, etc.)."
+      ]
+    },
+    {
+      "categoria": "acc",
+      "titulo": "Hacerse pasar por staff en Discord o MC",
+      "sanciones": [
+        "Advertencia (1/1), warn directo",
+        "Mute temporal de 6 hs",
+        "Mute temporal de 12 hs",
+        "Ban temporal de 1 día"
+      ],
+      "aplica": [],
+      "noAplica": [],
+      "notas": [
+        "Podés ayudar a otros usuarios, pero está prohibido usar el formato “1/1” y similares."
+      ]
+    },
+    {
+      "categoria": "pvp",
+      "titulo": "Matar con intención usando entry deny",
+      "sanciones": [
+        "Ban temporal de 16 hs",
+        "Ban temporal de 1 día",
+        "Ban temporal de 4 días",
+        "Ban temporal de 7 días"
+      ],
+      "aplica": [
+        "Invitás a un usuario a tu zona y activás /ps flag entry deny para que no pueda moverse y matarlo."
+      ],
+      "noAplica": [
+        "El usuario entra a tu zona sin tu permiso y activás el comando, porque no fue acordado entre ustedes."
+      ],
+      "notas": []
+    },
+    {
+      "categoria": "pvp",
+      "titulo": "Farmear kills (a un usuario o entre miembros del clan)",
+      "sanciones": [
+        "Ban temporal de 16 hs",
+        "Ban temporal de 1 día",
+        "Ban temporal de 7 días"
+      ],
+      "aplica": [
+        "Matar a un usuario más de 3 veces seguidas.",
+        "Matar multicuentas propias o entre usuarios del clan, entrando y saliendo."
+      ],
+      "noAplica": [],
+      "notas": []
+    },
+    {
+      "categoria": "acc",
+      "titulo": "Exceso de multicuentas (máximo 3)",
+      "sanciones": [
+        "Ban permanente"
+      ],
+      "aplica": [],
+      "noAplica": [],
+      "notas": [
+        "El máximo es de 3 cuentas por IP, para evitar farmeo de kills u obtención de ítems en varias cuentas.",
+        "Al superarlo, un staff te avisa y se banean las cuentas excedentes que elijas."
+      ]
+    },
+    {
+      "categoria": "base",
+      "titulo": "Grifeo en protecciones o alrededor del límite",
+      "sanciones": [
+        "Ban temporal de 16 hs",
+        "Ban temporal de 1 día",
+        "Ban temporal de 4 días",
+        "Ban temporal de 7 días"
+      ],
+      "aplica": [
+        "Romper bloques, poner lava o similar fuera de la base de un usuario de forma intencional.",
+        "Si te dan permisos dentro de la base y la rompés o ponés lava."
+      ],
+      "noAplica": [
+        "Te dan permisos sin avisarte y rompés su base o robás cosas, porque no hubo aviso."
+      ],
+      "notas": []
+    },
+    {
+      "categoria": "pvp",
+      "titulo": "Estafa en PvP amistosos o arreglados entre usuarios",
+      "sanciones": [
+        "Ban temporal de 16 hs",
+        "Ban temporal de 2 días",
+        "Ban temporal de 7 días",
+        "Ban temporal de 15 días"
+      ],
+      "aplica": [
+        "Ambos acuerdan un PvP a devolver cosas y uno se las queda, las quema o las vende."
+      ],
+      "noAplica": [
+        "No hubo acuerdo previo: el staff no puede actuar ni intervenir."
+      ],
+      "notas": []
+    },
+    {
+      "categoria": "base",
+      "titulo": "Protección cerca de otro usuario o staff",
+      "sanciones": [
+        "Avisos (warn 1/2 y 2/2), warn directo al 2/2",
+        "Ban temporal de 12 hs",
+        "Ban temporal de 1 día",
+        "Ban temporal de 7 días"
+      ],
+      "aplica": [],
+      "noAplica": [],
+      "notas": [
+        "Se avisa primero; si no la movés, se sanciona directo.",
+        "Ignorar las indicaciones del staff puede dar sanción directa.",
+        "Si seguís después del ban, el staff aplica la sanción que decida."
+      ]
+    },
+    {
+      "categoria": "acc",
+      "titulo": "Robo de cuentas de usuarios o staff",
+      "sanciones": [
+        "Ban temporal de 45 días",
+        "Ban permanente"
+      ],
+      "aplica": [
+        "Entrar a una cuenta sin consentimiento y robar ítems, sacar protecciones, grifear o provocar sanciones."
+      ],
+      "noAplica": [
+        "Prestaste tu cuenta: si se roban ítems o desaparecen, el staff no interviene ni sanciona porque hubo consentimiento al dar los datos."
+      ],
+      "notas": []
+    },
+    {
+      "categoria": "acc",
+      "titulo": "Robo de identidad o hacerse pasar por otro usuario",
+      "sanciones": [
+        "Aviso (warn 1/1), warn directo",
+        "Ban temporal de 12 hs",
+        "Ban temporal de 1 día"
+      ],
+      "aplica": [
+        "Usar /nick o entrar con un nombre similar para hacerse pasar por otro usuario y romper reglas."
+      ],
+      "noAplica": [],
+      "notas": []
+    },
+    {
+      "categoria": "pvp",
+      "titulo": "Intento de TPKILL o hacer TPKILL",
+      "sanciones": [
+        "Ban temporal de 16 hs",
+        "Ban temporal de 2 días",
+        "Ban temporal de 7 días",
+        "Ban temporal de 20 días"
+      ],
+      "aplica": [
+        "Un usuario envía /tp con consentimiento del otro y matan a uno o varios usuarios. Sean de un clan o amigos, todos son sancionados por igual."
+      ],
+      "noAplica": [
+        "Te envían un tp (o enviás uno) sin consentimiento del otro usuario: el staff no sanciona ni devuelve cosas."
+      ],
+      "notas": []
+    },
+    {
+      "categoria": "fair",
+      "titulo": "Hacks encontrados en SS",
+      "sanciones": [
+        "Ban temporal de 7 días",
+        "Ban temporal de 14 días"
+      ],
+      "aplica": [],
+      "noAplica": [],
+      "notas": [
+        "Si el usuario admite el uso antes o durante la SS, recibe menos días de sanción.",
+        "Todo depende del historial y de si es la 1.ª o 2.ª sanción."
+      ]
+    },
+    {
+      "categoria": "fair",
+      "titulo": "Uso de autoclick, macros y similares",
+      "sanciones": [
+        "Ban temporal de 16 hs",
+        "Ban temporal de 2 días",
+        "Ban temporal de 7 días"
+      ],
+      "aplica": [],
+      "noAplica": [],
+      "notas": []
+    },
+    {
+      "categoria": "acc",
+      "titulo": "Skins y nicks inapropiados",
+      "sanciones": [
+        "Aviso (1/1), warn directo",
+        "Ban temporal de 2 días",
+        "Ban temporal de 7 días"
+      ],
+      "aplica": [
+        "Cualquier skin con doble sentido, ofensiva o +18.",
+        "Cualquier nick +18 u obsceno."
+      ],
+      "noAplica": [],
+      "notas": [
+        "No leer las normas no te exime de ser sancionado."
+      ]
+    }
+  ]
+}

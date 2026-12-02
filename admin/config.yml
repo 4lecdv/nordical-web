@@ -1,0 +1,65 @@
+backend:
+  name: github
+  repo: TU-USUARIO/TU-REPOSITORIO   # <- cambialo (ej: juanperez/nordical-web)
+  branch: main
+  base_url: https://api.netlify.com
+
+locale: es
+media_folder: img
+public_folder: /img
+
+collections:
+  - name: contenido
+    label: Contenido de la web
+    files:
+      - name: normas
+        label: Normas del servidor
+        file: data/normas.json
+        fields:
+          - { label: Título principal, name: titulo, widget: string }
+          - { label: Texto de introducción, name: intro, widget: text }
+          - label: Avisos importantes
+            name: avisos
+            widget: list
+            field: { label: Aviso, name: aviso, widget: string }
+          - label: Pie de página
+            name: pie
+            widget: list
+            field: { label: Línea, name: linea, widget: string }
+          - label: Normas (el número sale del orden; arrastrá para reordenar)
+            name: normas
+            widget: list
+            label_singular: norma
+            summary: "{{fields.titulo}}"
+            fields:
+              - { label: Título, name: titulo, widget: string }
+              - label: Categoría
+                name: categoria
+                widget: select
+                options:
+                  - { label: Juego limpio, value: fair }
+                  - { label: Chat, value: chat }
+                  - { label: PvP, value: pvp }
+                  - { label: Economía, value: eco }
+                  - { label: Cuentas e identidad, value: acc }
+                  - { label: Bases, value: base }
+              - label: Sanciones (en orden: 1°, 2°, 3°…)
+                name: sanciones
+                widget: list
+                hint: "Empezá con Ban, Mute, Aviso o Advertencia. Si dice permanente, se pinta en rojo."
+                field: { label: Sanción, name: sancion, widget: string }
+              - label: Aplica si
+                name: aplica
+                widget: list
+                required: false
+                field: { label: Caso, name: caso, widget: string }
+              - label: No aplica si
+                name: noAplica
+                widget: list
+                required: false
+                field: { label: Caso, name: caso, widget: string }
+              - label: Notas
+                name: notas
+                widget: list
+                required: false
+                field: { label: Nota, name: nota, widget: string }
